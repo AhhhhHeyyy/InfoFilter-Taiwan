@@ -1,14 +1,26 @@
 [
   {
-    "meta_id": "169910",
+    "meta_id": "170053",
+    "gazette_id": "院臺忠字第1155026157號",
+    "title": "行政院公告：公告「中華民國一百十五年薔琵颱風風災災區範圍」，自115年10月21日生效",
+    "agency": "行政院",
+    "undertake_agency": "行政院",
+    "category": "法規",
+    "chapter": "綜合行政篇",
+    "date_published_roc": "中華民國115年12月11日",
+    "date_published": "2026-12-11",
+    "url": ""
+  },
+  {
+    "meta_id": "170054",
     "gazette_id": "",
-    "title": "行政院第4031次會議院長提示暨院會決定決議事項",
+    "title": "行政院第4032次會議院長提示暨院會決定決議事項",
     "agency": "行政院",
     "undertake_agency": "國家發展委員會",
     "category": "專載",
     "chapter": "附錄",
-    "date_published_roc": "中華民國115年12月4日",
-    "date_published": "2026-12-04",
+    "date_published_roc": "中華民國115年12月11日",
+    "date_published": "2026-12-11",
     "url": ""
   }
 ]
