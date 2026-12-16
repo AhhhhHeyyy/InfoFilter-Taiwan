@@ -526,5 +526,29 @@
     "date_published_roc": "中華民國115年12月11日",
     "date_published": "2026-12-11",
     "url": ""
+  },
+  "170158": {
+    "meta_id": "170158",
+    "gazette_id": "院臺勞字第1151033278號",
+    "title": "行政院令：115年12月2日修正公布之「就業保險法」部分條文，自116年1月1日施行",
+    "agency": "行政院",
+    "undertake_agency": "行政院",
+    "category": "法規",
+    "chapter": "綜合行政篇",
+    "date_published_roc": "中華民國115年12月16日",
+    "date_published": "2026-12-16",
+    "url": ""
+  },
+  "170154": {
+    "meta_id": "170154",
+    "gazette_id": "院臺勞字第1151033284號",
+    "title": "行政院令：115年12月2日修正公布之「性別平等工作法」部分條文，自116年1月1日施行",
+    "agency": "行政院",
+    "undertake_agency": "行政院",
+    "category": "法規",
+    "chapter": "綜合行政篇",
+    "date_published_roc": "中華民國115年12月16日",
+    "date_published": "2026-12-16",
+    "url": ""
   }
 }
